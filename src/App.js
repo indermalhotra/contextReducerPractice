@@ -1,6 +1,6 @@
 import Header from "./Heder";
 import Profile from "./profile";
-import Footer from "./Footer";
+import Footers from "./Footers";
 import "./styles.css";
 import UserContext from "./UserContext";
 
@@ -18,7 +18,7 @@ export default function App() {
       <div className="App">
         <Header />
         <Profile />
-        <Footer />
+        <Footers />
       </div>
     </UserContext.Provider>
   );
